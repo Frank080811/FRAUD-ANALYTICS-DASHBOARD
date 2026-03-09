@@ -1,0 +1,6 @@
+dash
+plotly
+pandas
+networkx
+dash-bootstrap-components
+dash-iconify
